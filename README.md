@@ -378,11 +378,45 @@ docker compose up
 Application updated
 ```
 
-## Future Improvements
+#  DevOps Best Practices
+
+- CI/CD automation
+- Containerized deployments
+- Cloud infrastructure usage
+- Infrastructure as code ready architecture
+- Automated build and release workflow
+
+---
+
+#  Learning Outcomes
+
+- Build CI/CD pipelines using GitHub Actions
+- Containerize applications using Docker
+- Automate cloud deployments on AWS EC2
+- Implement Docker Compose based deployment
+- Secure infrastructure automation using SSH
+
+---
+
+#  Future Improvements
 
 - Add Nginx reverse proxy
-- Add HTTPS via Let's Encrypt
-- Push image to registry (ECR / Docker Hub)
-- Add zero-downtime deployment strategy
-- Move to Kubernetes
+- Enable HTTPS with Let's Encrypt
+- Add monitoring using Prometheus & Grafana
+- Implement Kubernetes deployment
+- Use Terraform for infrastructure provisioning
+
+---
+
+#  Author
+
+Amruth Swamy c p
+
+Cloud | DevOps | SRE Engineer
+
+Portfolio:
+https://amruthswamywork.github.io/Amruthswamy_Cloud-DevOps-SRE_Engineer_portfolio-/#/
+
+GitHub:
+https://github.com/amruthswamywork
 
